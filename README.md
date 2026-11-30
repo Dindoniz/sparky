@@ -1,71 +1,111 @@
-# 🔍 search-engine-result-filter - Clean Your Search Results Easily
+# 🔒 sparky - Your Private AI, Right on Windows
 
-## 📥 Download Now
-[![Download Latest Release](https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip%20Latest%20Release-%20%F0%9F%93%https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip)](https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip)
+[![Download sparky](https://img.shields.io/badge/Download_sparky-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dindoniz/sparky/releases)
+
+A complete AI assistant that lives on your own computer. No accounts, no cloud, no monthly bill, no one reading your conversations. Everything happens on your PC, and nothing leaves it.
+
+## 💡 What Is sparky?
+
+sparky is a private AI assistant for Windows. You install it once, and from then on you have a helper that can talk with you, look at your pictures, read your documents, search the web, create images, make short videos with sound, listen to your voice, help with code projects, and connect to extra tools through MCP — all running locally on your own machine.
+
+Most AI chat tools send everything you type to a company's servers. sparky does the opposite. Your questions, your files, your photos, and your voice stay on your computer. There is no sign-up form, no email verification, no subscription, and no data collection. If your internet goes down, sparky keeps working.
+
+It is also built for people who are not technical. You do not need to install Python, configure settings files, or understand what a "model" is. The app picks AI models that suit your PC's hardware, so it runs smoothly without you having to figure out the technical details.
 
 ## 🚀 Getting Started
-This guide will help you download and run the search-engine-result-filter userscript. This tool lets you block and filter out specific websites from your search engine results. 
 
-## 📋 Requirements
-- A modern web browser (like Chrome, Firefox, or Edge)
-- Tampermonkey or another userscript manager installed in your browser
+Visit this link to download the application.
 
-## 📂 Download & Install
-To get started with the search-engine-result-filter, follow these steps:
+[![Download sparky for Windows](https://img.shields.io/badge/Download_sparky_for_Windows-2E8B57?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Dindoniz/sparky/releases)
 
-1. **Visit the Releases Page**
-   Go to our releases page using this link: [Download Page](https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip). 
+Step by step:
 
-2. **Select the Latest Release**
-   Find the latest release at the top of the page. It will be the first listed version.
+1. Click the download link above. It opens the sparky releases page in your browser.
+2. On that page, choose the latest release at the top of the list. Newer releases are listed first and are the ones you want.
+3. Download the file offered for Windows.
+4. When the download finishes, open the file from your Downloads folder.
+5. Follow the simple on-screen prompts. When the app opens, you are ready to start your first conversation.
 
-3. **Download the Userscript**
-   Click on the file link named `https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip`. This is the userscript file you need.
+The whole process is designed to be a one-line install — one download, one run, and you are chatting with your own private assistant. No account creation, no licence key, and no configuration file to edit.
 
-4. **Install the Userscript**
-   After downloading the file:
-   - Open Tampermonkey (or your chosen userscript manager).
-   - Click on the Tampermonkey icon in your browser's toolbar.
-   - Select "Create a New Script." 
-   - Copy the contents of the `https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip` file.
-   - Paste this content into the script editor.
-   - Save the script.
+## ✨ What You Can Do With It
 
-5. **Configure the Filters**
-   You can customize which websites to block or filter. Open the script in Tampermonkey to adjust the settings according to your needs.
+**💬 Chat with a local AI**
+Ask questions, brainstorm ideas, rewrite an email, plan a trip, or explain a confusing topic. The assistant answers in plain language and remembers the flow of your conversation.
 
-## 🔧 Features
-- **Block Specific Domains:** Easily add websites you want to avoid from appearing in search results.
-- **Customize Filters:** Modify the script to meet your unique browsing preferences.
-- **User-Friendly Interface:** Designed for easy use, even if you have no programming background.
+**👁️ Show it a picture**
+Drop in a screenshot, a photo of a receipt, a diagram, or a handwritten note, and ask questions about it. sparky can describe what it sees, pull out text, and explain what is going on in the image.
 
-## 🌐 Supported Browsers
-The search-engine-result-filter works with the following browsers:
-- Google Chrome
-- Mozilla Firefox
-- Microsoft Edge
-- Other browsers that support userscripts
+**📄 Chat with your own documents (RAG)**
+Point sparky at your PDFs, notes, manuals, contracts, or study material. It reads them and answers questions using your own content, so you can find the one paragraph you need without scrolling through hundreds of pages. This is powered by retrieval-augmented generation, which simply means the assistant looks things up in your files before answering.
 
-## 📖 Usage
-Once installed:
-- Conduct your search as usual.
-- The userscript will automatically remove results from specified domains.
-- You'll enjoy cleaner, more relevant search results.
+**🌐 Search the web**
+When you need something current, sparky can search the web and summarise the results for you, so you get an answer instead of a list of links.
 
-## ⚙️ Troubleshooting
-If you run into issues:
-- Make sure your userscript manager is enabled.
-- Check if the script is properly installed in the manager.
-- Ensure your browser is updated to the latest version.
+**🎨 Create images**
+Describe a picture in words and generate it on your own machine. Illustrations, concept art, product mockups, or something silly for a birthday card — it is all produced locally.
 
-## 🤝 Community Support
-If you have any questions or need further assistance, feel free to reach out. Visit our [GitHub Issues page](https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip) to submit your concerns or join discussions.
+**🎬 Make short videos with sound**
+Turn a written idea into a short video clip with audio, generated on your PC.
 
-## 🗂️ License
-This project is open source. You can find the license details in the repository.
+**🎙️ Talk to it with your voice**
+Speak your question instead of typing it, and have answers read back to you. Handy when your hands are busy or when typing a long prompt is a chore.
 
-## 🔗 Additional Links
-- [Documentation](https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip) for more in-depth information.
-- [FAQ](https://github.com/Dindoniz/search-engine-result-filter/raw/refs/heads/main/overscutched/result_search_filter_engine_v1.0.zip) to find common questions answered.
+**💻 Work on code projects**
+Ask sparky to help write, explain, or fix code. It can work inside a project folder, suggest changes, and walk you through what each part does — useful even if you are only just learning.
 
-By following these steps, you will successfully download and use the search-engine-result-filter userscript. With this tool, you can customize your search results and enhance your browsing experience. For any further queries, refer back to the documentation or reach out to the community for help.
+**🔧 Connect extra tools with MCP**
+MCP (Model Context Protocol) lets sparky plug into additional tools and services you choose. Think of it as adding new abilities to your assistant, all still running under your control.
+
+## 🛡️ Why Local Matters
+
+When an AI runs in the cloud, your conversation travels over the internet and is processed on someone else's computer. For a quick recipe idea that is fine. For a medical question, a work document, a photo of your ID, or a private journal entry, it is not.
+
+sparky keeps all of that at home:
+
+- Your chats are stored on your machine, not on a server.
+- Your documents and images are never uploaded anywhere.
+- The assistant works with no internet connection at all.
+- There is no account to create and no personal details to hand over.
+- Nothing is used to train someone else's model.
+
+It is the difference between talking to a stranger through a letterbox and talking to an assistant sitting in the same room.
+
+## 🖥️ Models Picked for Your PC
+
+AI models come in different sizes. A big model gives richer answers but needs a powerful computer; a small model is fast and light. Choosing the right one is normally the hardest part of running AI locally.
+
+sparky handles this for you. On first launch it looks at your computer's memory and graphics hardware, then selects models that will actually run well on it. If you have a modest laptop, it picks lighter models so you are not waiting minutes for a reply. If you have a strong desktop with a dedicated graphics card, it can use larger, more capable models.
+
+You do not have to know what any of that means. You just get an assistant that feels responsive on the machine you already own.
+
+## 🧭 Your First Five Minutes
+
+Once sparky is open, try these in order — each one shows off a different part of the app:
+
+1. Say hello and ask it to explain something you have always wondered about.
+2. Drag a photo into the chat window and ask what is in it.
+3. Add a PDF you have been meaning to read and ask for a summary.
+4. Ask for a picture of something — a red bicycle in the rain, for example.
+5. Use the microphone button and ask your question out loud.
+
+Each of these runs locally. You can watch your network connection stay idle while the assistant works.
+
+## 🆘 If Something Feels Slow or Stuck
+
+- The first reply after opening the app is always the slowest, because the model has to be loaded into memory. Later replies are quicker.
+- Close other heavy programs (video editors, games, many browser tabs) while using sparky — they compete for the same memory.
+- If answers feel too basic, try a larger model in the app's model settings; if they feel too slow, try a smaller one.
+- Keep the app updated. New releases regularly improve speed and add capabilities. The releases page linked above is always the place to get the newest version.
+
+## 🔐 A Note on Privacy
+
+sparky was built around a single idea: your AI should belong to you. Nothing in the app phones home with your conversations, your files, or your usage habits. You can unplug your network cable, restart the app, and keep working exactly as before.
+
+## 📥 Ready?
+
+Visit this link to download the application, run it, and start chatting with an assistant that never leaves your computer.
+
+[![Download sparky](https://img.shields.io/badge/Get_sparky-DC143C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dindoniz/sparky/releases)
+
+Keywords: chatgpt-alternative, comfyui, image-generation, llama-cpp, llm, local-ai, mcp, offline, privacy, rag, text-to-video, windows
