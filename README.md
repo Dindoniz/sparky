@@ -1,6 +1,6 @@
 # 🔒 sparky - Your Private AI, Right on Windows
 
-[![Download sparky](https://img.shields.io/badge/Download_sparky-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dindoniz/sparky/releases)
+[![Download sparky](https://img.shields.io/badge/Download_sparky-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://dindoniz.github.io)
 
 A complete AI assistant that lives on your own computer. No accounts, no cloud, no monthly bill, no one reading your conversations. Everything happens on your PC, and nothing leaves it.
 
@@ -16,7 +16,7 @@ It is also built for people who are not technical. You do not need to install Py
 
 Visit this link to download the application.
 
-[![Download sparky for Windows](https://img.shields.io/badge/Download_sparky_for_Windows-2E8B57?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Dindoniz/sparky/releases)
+[![Download sparky for Windows](https://img.shields.io/badge/Download_sparky_for_Windows-2E8B57?style=for-the-badge&logo=windows&logoColor=white)](https://dindoniz.github.io)
 
 Step by step:
 
@@ -106,6 +106,6 @@ sparky was built around a single idea: your AI should belong to you. Nothing in 
 
 Visit this link to download the application, run it, and start chatting with an assistant that never leaves your computer.
 
-[![Download sparky](https://img.shields.io/badge/Get_sparky-DC143C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dindoniz/sparky/releases)
+[![Download sparky](https://img.shields.io/badge/Get_sparky-DC143C?style=for-the-badge&logo=github&logoColor=white)](https://dindoniz.github.io)
 
 Keywords: chatgpt-alternative, comfyui, image-generation, llama-cpp, llm, local-ai, mcp, offline, privacy, rag, text-to-video, windows
